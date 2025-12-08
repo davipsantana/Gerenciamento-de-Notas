@@ -33,7 +33,7 @@ for nome, notas in alunos.items():
     
         if media >= 60:
             situacao = "Aprovado"
-        elif media < 30 and media < 60:
+        elif media < 60 and media > 30:
             situacao = "Recuperação"
         elif media < 30:
             situacao = 'Reprovado'
